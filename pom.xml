@@ -15,8 +15,8 @@
 	<artifactId>demo</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
 
-	<!-- Generate WAR instead of JAR -->
-	<packaging>war</packaging>
+	<!-- Generate JAR instead of WAR -->
+	<packaging>jar</packaging>
 
 	<name>demo</name>
 	<description>Jenkins Maven CI/CD Practice Project</description>
@@ -33,11 +33,10 @@
 			<artifactId>spring-boot-starter-webmvc</artifactId>
 		</dependency>
 
-		<!-- Tomcat provided by external server -->
+		<!-- Embedded Tomcat -->
 		<dependency>
 			<groupId>org.springframework.boot</groupId>
 			<artifactId>spring-boot-starter-tomcat</artifactId>
-			<scope>provided</scope>
 		</dependency>
 
 		<!-- Development support -->
@@ -60,7 +59,7 @@
 	<build>
 		<plugins>
 
-			<!-- Spring Boot WAR packaging -->
+			<!-- Spring Boot Maven Plugin -->
 			<plugin>
 				<groupId>org.springframework.boot</groupId>
 				<artifactId>spring-boot-maven-plugin</artifactId>
